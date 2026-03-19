@@ -1,0 +1,53 @@
+/* CSS */
+body {
+   margin: 0;
+   padding: 0;
+   font-size: 0.95em;
+   background-color: #94d7e3;
+}
+
+h1 {
+   font-family: Futura, Helvetica, Arial, 'sans-serif';
+   margin-top: 0;
+}
+
+
+
+#wrapper {
+   margin: 0 auto;
+   width: 500px;
+   background-color: white;
+   height: 100%;
+   border-left: 2px solid black;
+   border-right: 2px solid black;
+}
+#meatpotates {
+   padding: 0px 30px;
+}
+img {
+   border: 2px solid black;
+}
+#imagerow {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   padding-bottom: 10px;
+}
+#imagerow img {
+   width: 100%;
+}
+.pigimg {
+   z-index: 1;
+}
+.cowimg {
+   rotate: 10deg;
+   z-index: 2;
+   margin-left: -50px;
+}
+#feature {
+   background-color: yellow;
+   width: 100%;
+   padding: 5px 0px;
+}
+#feature h2 {
+   padding-left: 3px;
+}
